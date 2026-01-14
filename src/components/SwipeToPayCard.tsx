@@ -20,7 +20,7 @@ const SwipeToPayCard = ({ onSuccess }: SwipeToPayCardProps) => {
     ['0%', '100%']
   )
 
-  const handleDragEnd = (event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+  const handleDragEnd = (_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
     if (info.offset.x >= threshold) {
       setIsUnlocked(true)
       setIsProcessing(true)

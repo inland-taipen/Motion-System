@@ -9,7 +9,7 @@ import ToastNotification, { Toast } from './components/ToastNotification'
 import Confetti from './components/Confetti'
 
 function App() {
-  const [balance, setBalance] = useState(5420.75)
+  const balance = 5420.75
   const [toast, setToast] = useState<Toast | null>(null)
   const [showConfetti, setShowConfetti] = useState(false)
 

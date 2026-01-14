@@ -43,7 +43,7 @@ const ProgressSteps = () => {
           />
 
           <div className="relative flex justify-between">
-            {steps.map((step, index) => {
+            {steps.map((step) => {
               const isActive = currentStep >= step.id
               const isCurrent = currentStep === step.id
 
